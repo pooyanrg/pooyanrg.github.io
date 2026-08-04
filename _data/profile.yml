@@ -52,7 +52,7 @@ experience:
 - name: Google DeepMind
   logo: /assets/images/badges/deepmind-color.png
   position: Student Researcher (Ph.D.)
-  date: Aug. 2024 - present
+  date: Aug. 2026 - present
 #   logo: /assets/images/badges/PKU_red.png
 #   position: Research Intern
 #   date: Sep. 2019 - Jul. 2021
@@ -60,9 +60,11 @@ experience:
 awards:
 - name:  Charles E. Gavin Research Fellowship
   date: 2022
-- name: National Organization for Exceptional Talents (NODET) 
+- name: National Organization for Exceptional Talents (NODET)
+  logo: /assets/images/badges/Sampad.png 
   date: 2008-2012
 - name: National Organization for Exceptional Talents (NODET) 
+  logo: /assets/images/badges/Sampad.png
   date: 2005-2008
 # - name: A quick brown fox jumps over the lazy dog and runs away award
 #   date: 2021
