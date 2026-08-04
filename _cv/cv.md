@@ -1,13 +1,13 @@
 ---
 layout: default
-title: CV / Resume
+title: CV
 navbar_title: CV/Resume
 ---
 
 <div class="row">
     <div class="col-12">
         <div class="d-flex justify-content-between align-items-center mb-3">
-            <h2 class="m-0">CV / Resume</h2>
+            <h2 class="m-0">CV</h2>
             <a class="btn btn-primary" href="{{ '/assets/Pooyan_CV.pdf' | relative_url }}" download>
                 <i class="fas fa-download"></i> Download PDF
             </a>
