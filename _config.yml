@@ -35,7 +35,10 @@ plugins:
 # timezone: US/Chicago
 
 collections:
-  - publications
-  - news
-  - showcase
-  - posts
+  publications:
+  news:
+  showcase:
+  posts:
+  cv:
+    output: true
+    permalink: /:path/

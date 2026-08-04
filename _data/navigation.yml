@@ -7,6 +7,8 @@ pages:
 #   url: /index_layout2
 - name: Publications
   url: /publications
+- name: CV/Resume
+  url: /cv
 # - name: Blog
 #   url: /blog
 # - name: Showcase
