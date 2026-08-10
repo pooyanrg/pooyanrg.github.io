@@ -1,5 +1,5 @@
 ---
-title:          "Vision language models are blind: Failing to translate detailed visual features into words"
+title:          "Vision language models are blind"
 date:           2024-07-09 00:01:00 +0000
 selected:       true
 pub:            "Asian Conference on Computer Vision (ACCV)"
